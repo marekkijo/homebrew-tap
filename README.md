@@ -19,7 +19,7 @@ official 7zz bundled, is on the [releases page](https://github.com/marekkijo/7zi
 | `7zip` | Graphite (default) |
 | `7zip-light` | Light |
 | `7zip-dark` | Dark |
-| `7zip-classic` | Classic colours |
+| `7zip-classic` | Classic colors |
 | `7zip-accent` | Accent |
 | `7zip-accent-light` | Accent Light |
 | `7zip-accent-dark` | Accent Dark |
