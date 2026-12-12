@@ -13,7 +13,7 @@ import sys
 
 SETS = ["graphite", "light", "dark", "classic", "accent",
         "accent-light", "accent-dark", "accent-silver", "accent-midnight"]
-TITLES = {"graphite": "Graphite", "light": "Light", "dark": "Dark", "classic": "Classic colours",
+TITLES = {"graphite": "Graphite", "light": "Light", "dark": "Dark", "classic": "Classic colors",
           "accent": "Accent", "accent-light": "Accent Light", "accent-dark": "Accent Dark",
           "accent-silver": "Accent Silver", "accent-midnight": "Accent Midnight"}
 
@@ -31,7 +31,8 @@ def main():
     version = tag[1:] if tag.startswith("v") else tag
     here = os.path.dirname(os.path.abspath(__file__))
     for s in SETS:
-        dmg = f"7-Zip-{s}-lite.dmg"
+        part = "" if s == "graphite" else f"-{s}"
+        dmg = f"7-Zip-{version}{part}-lite.dmg"
         if dmg not in shas:
             print("skipped", token(s), "(no", dmg, "in the release)")
             continue
@@ -41,7 +42,7 @@ def main():
   version "{version}"
   sha256 "{shas[dmg]}"
 
-  url "https://github.com/marekkijo/7zip-mac/releases/download/v#{{version}}/{dmg}"
+  url "https://github.com/marekkijo/7zip-mac/releases/download/v#{{version}}/7-Zip-#{{version}}{part}-lite.dmg"
   name "7-Zip"
   desc "Unofficial native GUI for the 7-Zip archiver{icons}"
   homepage "https://github.com/marekkijo/7zip-mac"
