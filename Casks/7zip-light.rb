@@ -13,7 +13,7 @@ cask "7zip-light" do
   end
 
   conflicts_with cask: ["7zip", "7zip-dark", "7zip-classic", "7zip-accent", "7zip-accent-light", "7zip-accent-dark", "7zip-accent-silver", "7zip-accent-midnight"]
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
   depends_on formula: ["sevenzip", "unar"]
 
   app "7-Zip.app"

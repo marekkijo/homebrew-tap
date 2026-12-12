@@ -53,7 +53,7 @@ def main():
   end
 
   conflicts_with cask: [{others}]
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
   depends_on formula: ["sevenzip", "unar"]
 
   app "7-Zip.app"
