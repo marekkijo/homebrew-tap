@@ -1,8 +1,8 @@
 cask "7zip" do
-  version "0.1.0-test1"
-  sha256 "bf9cb4822a494ccc4e0a0d2b1aaa1f9a3add70d6b54c748ccac20eedf5503936"
+  version "1.0.0"
+  sha256 "b0ad4a4adf167136e3c4d30b1ba8389d1986c90f3d26863d5e4c743cae32f576"
 
-  url "https://github.com/marekkijo/7zip-mac/releases/download/v#{version}/7-Zip-graphite-lite.dmg"
+  url "https://github.com/marekkijo/7zip-mac/releases/download/v#{version}/7-Zip-#{version}-lite.dmg"
   name "7-Zip"
   desc "Unofficial native GUI for the 7-Zip archiver"
   homepage "https://github.com/marekkijo/7zip-mac"
