@@ -1,6 +1,6 @@
 cask "7zip-accent-silver" do
-  version "1.0.3"
-  sha256 "e6c8e7b6e0bf7b0247cffbf10c8adbf6a0f2e6ce99ca6af493d293dc2d2dd00b"
+  version "1.0.8"
+  sha256 "04c66588afe49873a39e492f39c7dd8f9350f9fa5fd99a6339b11bc5a4e15499"
 
   url "https://github.com/marekkijo/7zip-mac/releases/download/v#{version}/7-Zip-#{version}-accent-silver-lite.dmg"
   name "7-Zip"

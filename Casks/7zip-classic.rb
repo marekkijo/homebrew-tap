@@ -1,6 +1,6 @@
 cask "7zip-classic" do
-  version "1.0.3"
-  sha256 "f3e24f299750cd94e0b0c72cde0bf986188a24937dc5030b59e52098eb0e6ea2"
+  version "1.0.8"
+  sha256 "204d823899c722570b83c3239650e2df264d82ff14338451ff08e30061c0ea73"
 
   url "https://github.com/marekkijo/7zip-mac/releases/download/v#{version}/7-Zip-#{version}-classic-lite.dmg"
   name "7-Zip"

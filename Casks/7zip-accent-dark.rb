@@ -1,6 +1,6 @@
 cask "7zip-accent-dark" do
-  version "1.0.3"
-  sha256 "7084af16691d1e91b03d7defcd703dd887c5d0d4316bc4f110af1b7c0f49c8a5"
+  version "1.0.8"
+  sha256 "9eb6d47ec6d05a5bd01564692733954ff4f589ea871885037dc3ec1266cd10c8"
 
   url "https://github.com/marekkijo/7zip-mac/releases/download/v#{version}/7-Zip-#{version}-accent-dark-lite.dmg"
   name "7-Zip"
